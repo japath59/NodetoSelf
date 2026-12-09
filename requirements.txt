@@ -17,3 +17,5 @@ requests
 jupyter
 ipykernel
 
+streamlit
+streamlit-folium
