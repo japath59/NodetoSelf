@@ -1,0 +1,7 @@
+scenario_id,name,zone_id,node_ids,affects_nodes,edge_modes,description
+S01,Category 4 hurricane on the Gulf Coast,Z01,,True,ship;barge,Gulf ports and refineries inside the corridor close; sea and barge legs into it stop.
+S02,Port of Itaqui closure,,N006,False,,The São Luís export terminal stops loading aluminum.
+S03,Guyana bauxite export restriction,Z08,,True,,Bauxite exports from Linden stop for the duration of a border dispute.
+S04,Mississippi River low water,Z05,,False,barge,Barge traffic on the Mississippi and Ohio stops; ports stay open.
+S05,Lower Amazon flood season,Z02,,False,ship;barge,River terminals stay open but river shipping out of the Amazon stops.
+S06,St. Lawrence freeze-up,Z07,,False,ship,Shipping to the upper St. Lawrence stops for the winter.

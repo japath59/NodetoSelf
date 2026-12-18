@@ -1,0 +1,243 @@
+DisNo.,Disaster Group,Disaster Subgroup,Disaster Type,Event Name,ISO,Country,Region,Location,Latitude,Longitude,Start Year,Start Month,Total Deaths,Total Affected,"Total Damage, Adjusted ('000 US$)",Source,hazard_zone
+2006-M001-USA,Natural,Meteorological,Storm,Mock storm 001,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.439,-91.91,2006,9,0.0,10530.0,135614.0,Mock,Z01
+2021-M002-USA,Natural,Meteorological,Storm,Mock storm 002,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.235,-89.796,2021,10,2.0,37629.0,818435.0,Mock,Z01
+2008-M003-USA,Natural,Meteorological,Storm,Mock storm 003,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.694,-84.804,2008,6,59.0,9475.0,9553.0,Mock,Z01
+2022-M004-USA,Natural,Meteorological,Storm,Mock storm 004,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.72,-90.844,2022,9,,38389.0,,Mock,Z01
+2011-M005-USA,Natural,Meteorological,Storm,Mock storm 005,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.225,-93.924,2011,7,1.0,2745.0,1994883.0,Mock,Z01
+2023-M006-USA,Natural,Meteorological,Storm,Mock storm 006,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.043,-92.795,2023,8,12.0,29843.0,8836.0,Mock,Z01
+2016-M007-USA,Natural,Meteorological,Storm,Mock storm 007,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.301,-90.731,2016,7,5.0,,173460.0,Mock,Z01
+2016-M008-USA,Natural,Meteorological,Storm,Mock storm 008,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.07,-96.767,2016,6,0.0,17931.0,34923.0,Mock,Z01
+2023-M009-USA,Natural,Meteorological,Storm,Mock storm 009,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.521,-88.69,2023,10,0.0,7400.0,1382622.0,Mock,Z01
+2023-M010-USA,Natural,Meteorological,Storm,Mock storm 010,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.462,-92.971,2023,7,1.0,,49975.0,Mock,Z01
+2018-M011-USA,Natural,Meteorological,Storm,Mock storm 011,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.641,-83.021,2018,6,,14531.0,165167.0,Mock,Z01
+2011-M012-USA,Natural,Meteorological,Storm,Mock storm 012,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.742,-91.61,2011,10,14.0,14912.0,71855.0,Mock,Z01
+2025-M013-USA,Natural,Meteorological,Storm,Mock storm 013,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.904,-88.335,2025,9,32.0,1181.0,569638.0,Mock,Z01
+2014-M014-USA,Natural,Meteorological,Storm,Mock storm 014,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.011,-90.406,2014,11,1.0,188256.0,237759.0,Mock,Z01
+2010-M015-USA,Natural,Meteorological,Storm,Mock storm 015,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.563,-84.629,2010,7,1.0,6629.0,42581.0,Mock,Z01
+2020-M016-USA,Natural,Meteorological,Storm,Mock storm 016,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.801,-91.745,2020,7,21.0,1838.0,44378.0,Mock,Z01
+2002-M017-USA,Natural,Meteorological,Storm,Mock storm 017,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.926,-93.351,2002,7,1.0,4401.0,86540.0,Mock,Z01
+2016-M018-USA,Natural,Meteorological,Storm,Mock storm 018,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.759,-86.546,2016,11,17.0,7850.0,652771.0,Mock,Z01
+2016-M019-USA,Natural,Meteorological,Storm,Mock storm 019,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.315,-96.793,2016,9,1.0,463.0,108997.0,Mock,Z01
+2007-M020-USA,Natural,Meteorological,Storm,Mock storm 020,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.689,-90.291,2007,6,2.0,1576.0,155208.0,Mock,Z01
+2003-M021-USA,Natural,Meteorological,Storm,Mock storm 021,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.645,-91.971,2003,11,6.0,1143.0,204099.0,Mock,Z01
+2011-M022-USA,Natural,Meteorological,Storm,Mock storm 022,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.021,-84.066,2011,10,1.0,1080.0,664241.0,Mock,Z01
+2007-M023-USA,Natural,Meteorological,Storm,Mock storm 023,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.343,-86.698,2007,7,5.0,1787.0,63821.0,Mock,Z01
+2006-M024-USA,Natural,Meteorological,Storm,Mock storm 024,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.365,-90.483,2006,9,6.0,3931.0,29382.0,Mock,Z01
+2023-M025-USA,Natural,Meteorological,Storm,Mock storm 025,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.56,-86.762,2023,10,10.0,4323.0,64308.0,Mock,Z01
+2000-M026-USA,Natural,Meteorological,Storm,Mock storm 026,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.484,-95.616,2000,8,9.0,9602.0,62533.0,Mock,Z01
+2005-M027-USA,Natural,Meteorological,Storm,Mock storm 027,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.832,-89.581,2005,11,0.0,31218.0,93338.0,Mock,Z01
+2006-M028-USA,Natural,Meteorological,Storm,Mock storm 028,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.176,-91.302,2006,11,0.0,199.0,3617.0,Mock,Z01
+2016-M029-USA,Natural,Meteorological,Storm,Mock storm 029,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.016,-95.721,2016,6,1.0,6551.0,153027.0,Mock,Z01
+2022-M030-USA,Natural,Meteorological,Storm,Mock storm 030,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.226,-90.455,2022,6,4.0,3049.0,573786.0,Mock,Z01
+2025-M031-USA,Natural,Meteorological,Storm,Mock storm 031,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.868,-84.923,2025,6,2.0,12941.0,,Mock,Z01
+2004-M032-USA,Natural,Meteorological,Storm,Mock storm 032,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.482,-92.253,2004,10,2.0,4976.0,5722.0,Mock,Z01
+2005-M033-USA,Natural,Meteorological,Storm,Mock storm 033,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.359,-92.514,2005,9,0.0,1694.0,498845.0,Mock,Z01
+2018-M034-USA,Natural,Meteorological,Storm,Mock storm 034,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.559,-90.358,2018,10,0.0,38635.0,334699.0,Mock,Z01
+2009-M035-USA,Natural,Meteorological,Storm,Mock storm 035,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.231,-93.605,2009,10,2.0,305.0,96785.0,Mock,Z01
+2002-M036-USA,Natural,Meteorological,Storm,Mock storm 036,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.209,-93.688,2002,9,5.0,4281.0,5203049.0,Mock,Z01
+2017-M037-USA,Natural,Meteorological,Storm,Mock storm 037,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.242,-92.267,2017,8,9.0,18937.0,42488.0,Mock,Z01
+2012-M038-USA,Natural,Meteorological,Storm,Mock storm 038,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.88,-87.258,2012,6,1.0,2088.0,402657.0,Mock,Z01
+2025-M039-USA,Natural,Meteorological,Storm,Mock storm 039,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.189,-85.407,2025,11,4.0,1518.0,399710.0,Mock,Z01
+2021-M040-USA,Natural,Meteorological,Storm,Mock storm 040,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.077,-96.297,2021,6,4.0,4298.0,7060.0,Mock,Z01
+2004-M041-USA,Natural,Meteorological,Storm,Mock storm 041,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.497,-86.784,2004,9,2.0,1434.0,247.0,Mock,Z01
+2016-M042-USA,Natural,Meteorological,Storm,Mock storm 042,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),27.908,-90.177,2016,9,1.0,18591.0,167694.0,Mock,Z01
+2012-M043-USA,Natural,Meteorological,Storm,Mock storm 043,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.731,-96.077,2012,9,18.0,1162.0,37616.0,Mock,Z01
+2024-M044-USA,Natural,Meteorological,Storm,Mock storm 044,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.464,-96.256,2024,10,2.0,357.0,60555.0,Mock,Z01
+2018-M045-USA,Natural,Meteorological,Storm,Mock storm 045,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.931,-97.418,2018,9,3.0,,41986.0,Mock,Z01
+2025-M046-USA,Natural,Hydrological,Flood,Mock flood 046,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.742,-90.558,2025,5,1.0,59160.0,,Mock,Z01
+2011-M047-USA,Natural,Hydrological,Flood,Mock flood 047,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.355,-88.026,2011,6,4.0,29154.0,22174.0,Mock,Z01
+2015-M048-USA,Natural,Hydrological,Flood,Mock flood 048,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),31.5,-88.246,2015,4,2.0,,38481.0,Mock,Z01
+2019-M049-USA,Natural,Hydrological,Flood,Mock flood 049,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.899,-87.133,2019,4,5.0,154.0,30419.0,Mock,Z01
+2014-M050-USA,Natural,Hydrological,Flood,Mock flood 050,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.468,-90.213,2014,4,1.0,24545.0,2925.0,Mock,Z01
+2003-M051-USA,Natural,Hydrological,Flood,Mock flood 051,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.962,-88.404,2003,1,2.0,89370.0,17425.0,Mock,Z01
+2008-M052-USA,Natural,Hydrological,Flood,Mock flood 052,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),28.326,-91.978,2008,2,3.0,35828.0,321347.0,Mock,Z01
+2020-M053-USA,Natural,Hydrological,Flood,Mock flood 053,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.864,-94.395,2020,5,2.0,61304.0,6677.0,Mock,Z01
+2010-M054-USA,Natural,Hydrological,Flood,Mock flood 054,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.443,-92.705,2010,1,2.0,74472.0,4824.0,Mock,Z01
+2016-M055-USA,Natural,Hydrological,Flood,Mock flood 055,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.958,-97.231,2016,5,,37024.0,16399.0,Mock,Z01
+2010-M056-USA,Natural,Hydrological,Flood,Mock flood 056,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),30.954,-90.316,2010,6,3.0,8053.0,,Mock,Z01
+2004-M057-USA,Natural,Hydrological,Flood,Mock flood 057,USA,United States of America,Americas,Gulf Coast hurricane corridor (illustrative),29.462,-96.753,2004,1,9.0,4487.0,,Mock,Z01
+2010-M058-BRA,Natural,Hydrological,Flood,Mock flood 058,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.144,-55.587,2010,2,27.0,9713.0,32492.0,Mock,Z02
+2008-M059-BRA,Natural,Hydrological,Flood,Mock flood 059,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.804,-48.379,2008,5,,,890.0,Mock,Z02
+2025-M060-BRA,Natural,Hydrological,Flood,Mock flood 060,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.713,-53.544,2025,6,3.0,10323.0,11565.0,Mock,Z02
+2016-M061-BRA,Natural,Hydrological,Flood,Mock flood 061,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.442,-57.157,2016,5,122.0,13061.0,70479.0,Mock,Z02
+2016-M062-BRA,Natural,Hydrological,Flood,Mock flood 062,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.966,-47.551,2016,6,6.0,10283.0,5591.0,Mock,Z02
+2024-M063-BRA,Natural,Hydrological,Flood,Mock flood 063,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.145,-54.458,2024,5,,975.0,6884.0,Mock,Z02
+2003-M064-BRA,Natural,Hydrological,Flood,Mock flood 064,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.563,-51.644,2003,4,4.0,238.0,4392.0,Mock,Z02
+2024-M065-BRA,Natural,Hydrological,Flood,Mock flood 065,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.238,-50.048,2024,6,4.0,52367.0,86767.0,Mock,Z02
+2020-M066-BRA,Natural,Hydrological,Flood,Mock flood 066,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.329,-53.624,2020,4,67.0,114425.0,338082.0,Mock,Z02
+2003-M067-BRA,Natural,Hydrological,Flood,Mock flood 067,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.947,-51.092,2003,4,9.0,32135.0,12342.0,Mock,Z02
+2010-M068-BRA,Natural,Hydrological,Flood,Mock flood 068,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.982,-51.619,2010,2,4.0,30566.0,15408.0,Mock,Z02
+2020-M069-BRA,Natural,Hydrological,Flood,Mock flood 069,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.876,-51.823,2020,6,0.0,7934.0,1648.0,Mock,Z02
+2005-M070-BRA,Natural,Hydrological,Flood,Mock flood 070,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.417,-51.212,2005,1,16.0,29645.0,,Mock,Z02
+2023-M071-BRA,Natural,Hydrological,Flood,Mock flood 071,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.503,-56.62,2023,6,4.0,57183.0,69301.0,Mock,Z02
+2003-M072-BRA,Natural,Hydrological,Flood,Mock flood 072,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-3.257,-52.259,2003,4,4.0,6863.0,,Mock,Z02
+2003-M073-BRA,Natural,Hydrological,Flood,Mock flood 073,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.619,-49.669,2003,6,,22421.0,5773.0,Mock,Z02
+2013-M074-BRA,Natural,Hydrological,Flood,Mock flood 074,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.882,-52.789,2013,4,2.0,163228.0,68296.0,Mock,Z02
+2000-M075-BRA,Natural,Hydrological,Flood,Mock flood 075,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.624,-50.553,2000,5,1.0,,,Mock,Z02
+2023-M076-BRA,Natural,Hydrological,Flood,Mock flood 076,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.642,-49.524,2023,1,1.0,84824.0,,Mock,Z02
+2004-M077-BRA,Natural,Hydrological,Flood,Mock flood 077,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.97,-55.212,2004,1,2.0,72931.0,5732.0,Mock,Z02
+2019-M078-BRA,Natural,Hydrological,Flood,Mock flood 078,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.069,-53.802,2019,4,3.0,19513.0,919.0,Mock,Z02
+2005-M079-BRA,Natural,Hydrological,Flood,Mock flood 079,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.902,-51.919,2005,2,9.0,151454.0,54864.0,Mock,Z02
+2000-M080-BRA,Natural,Hydrological,Flood,Mock flood 080,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.118,-51.336,2000,5,4.0,24898.0,14660.0,Mock,Z02
+2018-M081-BRA,Natural,Hydrological,Flood,Mock flood 081,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.98,-48.718,2018,2,4.0,54323.0,42800.0,Mock,Z02
+2018-M082-BRA,Natural,Hydrological,Flood,Mock flood 082,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.276,-50.482,2018,3,11.0,7535.0,4258.0,Mock,Z02
+2020-M083-BRA,Natural,Hydrological,Flood,Mock flood 083,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.336,-49.666,2020,1,1.0,1736.0,4380.0,Mock,Z02
+2016-M084-BRA,Natural,Hydrological,Flood,Mock flood 084,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.038,-47.718,2016,5,6.0,44104.0,6607.0,Mock,Z02
+2012-M085-BRA,Natural,Hydrological,Flood,Mock flood 085,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-3.035,-53.762,2012,6,5.0,242527.0,14336.0,Mock,Z02
+2015-M086-BRA,Natural,Hydrological,Flood,Mock flood 086,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.2,-48.181,2015,5,1.0,323.0,2131.0,Mock,Z02
+2019-M087-BRA,Natural,Hydrological,Flood,Mock flood 087,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.846,-55.077,2019,4,,38495.0,7559.0,Mock,Z02
+2009-M088-BRA,Natural,Hydrological,Flood,Mock flood 088,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.932,-53.557,2009,2,14.0,2350.0,7622.0,Mock,Z02
+2009-M089-BRA,Natural,Hydrological,Flood,Mock flood 089,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.816,-55.498,2009,6,9.0,5298.0,1794.0,Mock,Z02
+2021-M090-BRA,Natural,Hydrological,Flood,Mock flood 090,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.463,-48.712,2021,1,1.0,2774.0,141618.0,Mock,Z02
+2010-M091-BRA,Natural,Hydrological,Flood,Mock flood 091,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.163,-49.46,2010,4,11.0,6105.0,,Mock,Z02
+2004-M092-BRA,Natural,Hydrological,Flood,Mock flood 092,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-0.457,-52.55,2004,5,2.0,2908.0,7780.0,Mock,Z02
+2024-M093-BRA,Natural,Hydrological,Flood,Mock flood 093,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.452,-48.232,2024,4,1.0,,44001.0,Mock,Z02
+2021-M094-BRA,Natural,Hydrological,Flood,Mock flood 094,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-3.069,-50.541,2021,6,7.0,,,Mock,Z02
+2004-M095-BRA,Natural,Hydrological,Flood,Mock flood 095,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-1.539,-54.022,2004,1,3.0,9905.0,16789.0,Mock,Z02
+2006-M096-BRA,Natural,Hydrological,Flood,Mock flood 096,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.346,-53.012,2006,4,2.0,13979.0,,Mock,Z02
+2019-M097-BRA,Natural,Hydrological,Flood,Mock flood 097,BRA,Brazil,Americas,Lower Amazon seasonal flooding (illustrative),-2.569,-50.32,2019,6,2.0,33660.0,26203.0,Mock,Z02
+2020-M098-HTI,Natural,Meteorological,Storm,Mock storm 098,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),17.944,-73.176,2020,11,2.0,641.0,7138.0,Mock,Z03
+2008-M099-JAM,Natural,Meteorological,Storm,Mock storm 099,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),17.026,-63.575,2008,11,4.0,949.0,21297.0,Mock,Z03
+2012-M100-JAM,Natural,Meteorological,Storm,Mock storm 100,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),13.56,-72.234,2012,9,2.0,,85309.0,Mock,Z03
+2011-M101-JAM,Natural,Meteorological,Storm,Mock storm 101,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),19.416,-74.921,2011,8,1.0,8781.0,,Mock,Z03
+2022-M102-JAM,Natural,Meteorological,Storm,Mock storm 102,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),14.275,-70.68,2022,7,2.0,1567.0,155642.0,Mock,Z03
+2000-M103-CUB,Natural,Meteorological,Storm,Mock storm 103,CUB,Cuba,Americas,Caribbean hurricane belt (illustrative),18.496,-64.165,2000,8,4.0,339957.0,,Mock,Z03
+2002-M104-DOM,Natural,Meteorological,Storm,Mock storm 104,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),20.099,-80.038,2002,9,1.0,2962.0,743990.0,Mock,Z03
+2024-M105-HTI,Natural,Meteorological,Storm,Mock storm 105,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),15.842,-71.672,2024,7,0.0,7911.0,219506.0,Mock,Z03
+2012-M106-JAM,Natural,Meteorological,Storm,Mock storm 106,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),17.524,-71.476,2012,8,6.0,1094.0,60537.0,Mock,Z03
+2015-M107-HTI,Natural,Meteorological,Storm,Mock storm 107,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),16.39,-76.892,2015,11,25.0,12968.0,78004.0,Mock,Z03
+2010-M108-HTI,Natural,Meteorological,Storm,Mock storm 108,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),15.819,-80.397,2010,7,17.0,20336.0,180.0,Mock,Z03
+2025-M109-JAM,Natural,Meteorological,Storm,Mock storm 109,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),16.272,-65.33,2025,8,,2665.0,16312.0,Mock,Z03
+2004-M110-JAM,Natural,Meteorological,Storm,Mock storm 110,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),15.45,-65.281,2004,11,,4949.0,5855152.0,Mock,Z03
+2023-M111-JAM,Natural,Meteorological,Storm,Mock storm 111,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),13.229,-69.324,2023,11,,,25650.0,Mock,Z03
+2003-M112-DOM,Natural,Meteorological,Storm,Mock storm 112,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),16.314,-79.926,2003,9,6.0,22510.0,74495.0,Mock,Z03
+2010-M113-DOM,Natural,Meteorological,Storm,Mock storm 113,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),15.29,-78.047,2010,9,4.0,562.0,27089.0,Mock,Z03
+2011-M114-JAM,Natural,Meteorological,Storm,Mock storm 114,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),18.455,-81.849,2011,6,,2097.0,3603.0,Mock,Z03
+2004-M115-CUB,Natural,Meteorological,Storm,Mock storm 115,CUB,Cuba,Americas,Caribbean hurricane belt (illustrative),16.047,-66.455,2004,11,0.0,2006.0,212042.0,Mock,Z03
+2014-M116-DOM,Natural,Meteorological,Storm,Mock storm 116,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),17.058,-65.922,2014,8,1.0,,391322.0,Mock,Z03
+2018-M117-HTI,Natural,Meteorological,Storm,Mock storm 117,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),14.933,-67.434,2018,8,76.0,,,Mock,Z03
+2009-M118-DOM,Natural,Meteorological,Storm,Mock storm 118,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),14.703,-67.554,2009,7,2.0,3119.0,302.0,Mock,Z03
+2021-M119-DOM,Natural,Meteorological,Storm,Mock storm 119,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),15.17,-75.546,2021,10,6.0,5674.0,49163.0,Mock,Z03
+2016-M120-CUB,Natural,Meteorological,Storm,Mock storm 120,CUB,Cuba,Americas,Caribbean hurricane belt (illustrative),14.535,-73.334,2016,7,,38681.0,165498.0,Mock,Z03
+2012-M121-CUB,Natural,Meteorological,Storm,Mock storm 121,CUB,Cuba,Americas,Caribbean hurricane belt (illustrative),18.494,-69.733,2012,11,4.0,21474.0,453.0,Mock,Z03
+2000-M122-HTI,Natural,Meteorological,Storm,Mock storm 122,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),19.654,-77.887,2000,7,45.0,746.0,,Mock,Z03
+2017-M123-HTI,Natural,Meteorological,Storm,Mock storm 123,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),13.771,-75.097,2017,6,0.0,17438.0,1117.0,Mock,Z03
+2018-M124-JAM,Natural,Meteorological,Storm,Mock storm 124,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),15.43,-62.669,2018,7,1.0,,28931.0,Mock,Z03
+2007-M125-JAM,Natural,Meteorological,Storm,Mock storm 125,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),15.189,-69.363,2007,11,4.0,49758.0,54399.0,Mock,Z03
+2012-M126-DOM,Natural,Meteorological,Storm,Mock storm 126,DOM,Dominican Republic,Americas,Caribbean hurricane belt (illustrative),20.328,-68.436,2012,8,0.0,4418.0,13854.0,Mock,Z03
+2012-M127-CUB,Natural,Meteorological,Storm,Mock storm 127,CUB,Cuba,Americas,Caribbean hurricane belt (illustrative),20.624,-79.133,2012,9,,4550.0,5707.0,Mock,Z03
+2016-M128-HTI,Natural,Geophysical,Earthquake,Mock earthquake 128,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),17.985,-77.94,2016,2,,4539.0,100224.0,Mock,Z03
+2001-M129-HTI,Natural,Geophysical,Earthquake,Mock earthquake 129,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),14.643,-79.014,2001,5,,9003.0,65206.0,Mock,Z03
+2011-M130-JAM,Natural,Geophysical,Earthquake,Mock earthquake 130,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),15.693,-76.924,2011,6,2.0,15240.0,7042.0,Mock,Z03
+2019-M131-HTI,Natural,Geophysical,Earthquake,Mock earthquake 131,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),19.027,-76.725,2019,8,11.0,2629.0,3953.0,Mock,Z03
+2023-M132-JAM,Natural,Geophysical,Earthquake,Mock earthquake 132,JAM,Jamaica,Americas,Caribbean hurricane belt (illustrative),13.019,-72.603,2023,10,55.0,98143.0,6977.0,Mock,Z03
+2016-M133-HTI,Natural,Geophysical,Earthquake,Mock earthquake 133,HTI,Haiti,Americas,Caribbean hurricane belt (illustrative),14.848,-78.447,2016,2,0.0,50333.0,136059.0,Mock,Z03
+2002-M134-BRA,Natural,Climatological,Drought,Mock drought 134,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-3.629,-45.646,2002,10,0.0,208079.0,59448.0,Mock,Z04
+2006-M135-BRA,Natural,Climatological,Drought,Mock drought 135,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-2.329,-43.171,2006,9,1.0,119817.0,,Mock,Z04
+2000-M136-BRA,Natural,Climatological,Drought,Mock drought 136,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-3.913,-38.174,2000,10,1.0,161984.0,29376.0,Mock,Z04
+2022-M137-BRA,Natural,Climatological,Drought,Mock drought 137,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-1.514,-43.601,2022,10,1.0,99362.0,249013.0,Mock,Z04
+2008-M138-BRA,Natural,Climatological,Drought,Mock drought 138,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-4.116,-39.539,2008,7,2.0,655196.0,505593.0,Mock,Z04
+2016-M139-BRA,Natural,Climatological,Drought,Mock drought 139,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-3.441,-44.491,2016,10,1.0,325775.0,51423.0,Mock,Z04
+2008-M140-BRA,Natural,Climatological,Drought,Mock drought 140,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-4.474,-38.577,2008,10,0.0,1117016.0,25150.0,Mock,Z04
+2013-M141-BRA,Natural,Climatological,Drought,Mock drought 141,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-1.395,-43.418,2013,9,0.0,715229.0,654926.0,Mock,Z04
+2010-M142-BRA,Natural,Climatological,Drought,Mock drought 142,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-7.331,-46.426,2010,10,0.0,168487.0,107898.0,Mock,Z04
+2021-M143-BRA,Natural,Climatological,Drought,Mock drought 143,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-4.65,-38.062,2021,8,1.0,311506.0,108500.0,Mock,Z04
+2006-M144-BRA,Natural,Climatological,Drought,Mock drought 144,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-5.172,-46.065,2006,8,0.0,1517352.0,223873.0,Mock,Z04
+2024-M145-BRA,Natural,Climatological,Drought,Mock drought 145,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-7.985,-44.108,2024,7,1.0,77385.0,,Mock,Z04
+2024-M146-BRA,Natural,Climatological,Drought,Mock drought 146,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-8.264,-44.483,2024,10,0.0,143624.0,7787.0,Mock,Z04
+2016-M147-BRA,Natural,Climatological,Drought,Mock drought 147,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-7.496,-45.176,2016,8,1.0,197972.0,23242.0,Mock,Z04
+2001-M148-BRA,Natural,Climatological,Drought,Mock drought 148,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-5.479,-39.695,2001,7,1.0,55488.0,106314.0,Mock,Z04
+2020-M149-BRA,Natural,Climatological,Drought,Mock drought 149,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-2.693,-44.896,2020,7,0.0,38112.0,166964.0,Mock,Z04
+2000-M150-BRA,Natural,Climatological,Drought,Mock drought 150,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-8.847,-42.935,2000,7,,72513.0,137680.0,Mock,Z04
+2012-M151-BRA,Natural,Climatological,Drought,Mock drought 151,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-9.75,-41.163,2012,9,1.0,650937.0,70049.0,Mock,Z04
+2023-M152-BRA,Natural,Climatological,Drought,Mock drought 152,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-4.644,-44.117,2023,8,7.0,331609.0,881592.0,Mock,Z04
+2021-M153-BRA,Natural,Climatological,Drought,Mock drought 153,BRA,Brazil,Americas,Northeast Brazil drought (illustrative),-7.578,-45.252,2021,8,0.0,573034.0,3566.0,Mock,Z04
+2004-M154-USA,Natural,Climatological,Drought,Mock drought 154,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.495,-89.847,2004,8,0.0,678598.0,9229.0,Mock,Z05
+2002-M155-USA,Natural,Climatological,Drought,Mock drought 155,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.243,-90.292,2002,8,2.0,67861.0,,Mock,Z05
+2004-M156-USA,Natural,Climatological,Drought,Mock drought 156,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),34.438,-89.164,2004,8,0.0,55229.0,,Mock,Z05
+2022-M157-USA,Natural,Climatological,Drought,Mock drought 157,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),32.569,-90.114,2022,9,1.0,442649.0,53899.0,Mock,Z05
+2003-M158-USA,Natural,Climatological,Drought,Mock drought 158,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.665,-88.569,2003,10,0.0,736773.0,,Mock,Z05
+2010-M159-USA,Natural,Climatological,Drought,Mock drought 159,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),30.392,-90.769,2010,9,2.0,73280.0,89039.0,Mock,Z05
+2019-M160-USA,Natural,Climatological,Drought,Mock drought 160,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.493,-89.584,2019,10,0.0,288930.0,25489.0,Mock,Z05
+2003-M161-USA,Natural,Climatological,Drought,Mock drought 161,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),34.569,-89.672,2003,9,,1004543.0,42449.0,Mock,Z05
+2000-M162-USA,Natural,Climatological,Drought,Mock drought 162,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),32.785,-90.115,2000,9,0.0,88159.0,256802.0,Mock,Z05
+2001-M163-USA,Natural,Climatological,Drought,Mock drought 163,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),36.062,-88.977,2001,8,1.0,698226.0,563773.0,Mock,Z05
+2023-M164-USA,Natural,Climatological,Drought,Mock drought 164,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.797,-88.975,2023,8,1.0,73700.0,59743.0,Mock,Z05
+2021-M165-USA,Natural,Climatological,Drought,Mock drought 165,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),31.555,-89.878,2021,10,1.0,801934.0,14013.0,Mock,Z05
+2005-M166-USA,Natural,Climatological,Drought,Mock drought 166,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.521,-89.562,2005,10,0.0,94308.0,90914.0,Mock,Z05
+2001-M167-USA,Natural,Climatological,Drought,Mock drought 167,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),36.936,-88.225,2001,7,0.0,17411.0,35640.0,Mock,Z05
+2012-M168-USA,Natural,Hydrological,Flood,Mock flood 168,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),38.014,-87.898,2012,2,0.0,2065.0,18284.0,Mock,Z05
+2012-M169-USA,Natural,Hydrological,Flood,Mock flood 169,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.653,-88.026,2012,3,,16986.0,65380.0,Mock,Z05
+2004-M170-USA,Natural,Hydrological,Flood,Mock flood 170,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),32.695,-90.632,2004,6,1.0,72847.0,9125.0,Mock,Z05
+2020-M171-USA,Natural,Hydrological,Flood,Mock flood 171,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),38.261,-87.76,2020,1,20.0,6708.0,11917.0,Mock,Z05
+2013-M172-USA,Natural,Hydrological,Flood,Mock flood 172,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),31.327,-90.86,2013,2,11.0,2427.0,15599.0,Mock,Z05
+2019-M173-USA,Natural,Hydrological,Flood,Mock flood 173,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),31.993,-89.76,2019,1,54.0,19743.0,30632.0,Mock,Z05
+2004-M174-USA,Natural,Hydrological,Flood,Mock flood 174,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.03,-88.603,2004,2,5.0,2827.0,519939.0,Mock,Z05
+2014-M175-USA,Natural,Hydrological,Flood,Mock flood 175,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),31.131,-90.092,2014,4,9.0,10788.0,,Mock,Z05
+2021-M176-USA,Natural,Hydrological,Flood,Mock flood 176,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.104,-88.182,2021,3,24.0,63151.0,17118.0,Mock,Z05
+2019-M177-USA,Natural,Hydrological,Flood,Mock flood 177,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),37.854,-87.66,2019,2,10.0,6186.0,16682.0,Mock,Z05
+2016-M178-USA,Natural,Hydrological,Flood,Mock flood 178,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),33.081,-90.338,2016,5,,4349.0,,Mock,Z05
+2006-M179-USA,Natural,Hydrological,Flood,Mock flood 179,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),31.7,-90.91,2006,3,3.0,460406.0,1491.0,Mock,Z05
+2011-M180-USA,Natural,Hydrological,Flood,Mock flood 180,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.679,-88.656,2011,1,25.0,4945.0,15376.0,Mock,Z05
+2010-M181-USA,Natural,Hydrological,Flood,Mock flood 181,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),37.474,-88.172,2010,6,1.0,12749.0,,Mock,Z05
+2013-M182-USA,Natural,Hydrological,Flood,Mock flood 182,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),35.782,-88.173,2013,2,6.0,8947.0,,Mock,Z05
+2006-M183-USA,Natural,Hydrological,Flood,Mock flood 183,USA,United States of America,Americas,Mississippi and Ohio low-water corridor (illustrative),34.282,-90.259,2006,6,1.0,,4466.0,Mock,Z05
+2001-M184-USA,Natural,Meteorological,Storm,Mock storm 184,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.136,-93.909,2001,7,1.0,14627.0,,Mock,Z06
+2005-M185-USA,Natural,Meteorological,Storm,Mock storm 185,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.206,-95.523,2005,7,,960797.0,914.0,Mock,Z06
+2007-M186-USA,Natural,Meteorological,Storm,Mock storm 186,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.196,-93.977,2007,8,28.0,295.0,1124232.0,Mock,Z06
+2008-M187-USA,Natural,Meteorological,Storm,Mock storm 187,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.45,-93.41,2008,6,0.0,3607.0,66741.0,Mock,Z06
+2010-M188-USA,Natural,Meteorological,Storm,Mock storm 188,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.339,-92.239,2010,8,1.0,14369.0,34888.0,Mock,Z06
+2006-M189-USA,Natural,Meteorological,Storm,Mock storm 189,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.642,-97.282,2006,11,0.0,779536.0,617157.0,Mock,Z06
+2006-M190-USA,Natural,Meteorological,Storm,Mock storm 190,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.73,-99.465,2006,10,3.0,9899.0,228816.0,Mock,Z06
+2006-M191-USA,Natural,Meteorological,Storm,Mock storm 191,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.703,-97.476,2006,7,0.0,13927.0,110724.0,Mock,Z06
+2015-M192-USA,Natural,Meteorological,Storm,Mock storm 192,USA,United States of America,Americas,Midwest severe convective storms (illustrative),38.592,-96.818,2015,8,0.0,7904.0,,Mock,Z06
+2005-M193-USA,Natural,Meteorological,Storm,Mock storm 193,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.828,-90.882,2005,10,,8167.0,109476.0,Mock,Z06
+2003-M194-USA,Natural,Meteorological,Storm,Mock storm 194,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.922,-94.58,2003,11,,3375.0,1258987.0,Mock,Z06
+2004-M195-USA,Natural,Meteorological,Storm,Mock storm 195,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.229,-91.93,2004,11,8.0,,22262.0,Mock,Z06
+2025-M196-USA,Natural,Meteorological,Storm,Mock storm 196,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.543,-97.549,2025,9,,76.0,47345.0,Mock,Z06
+2010-M197-USA,Natural,Meteorological,Storm,Mock storm 197,USA,United States of America,Americas,Midwest severe convective storms (illustrative),39.391,-96.908,2010,8,3.0,,39180.0,Mock,Z06
+2023-M198-USA,Natural,Meteorological,Storm,Mock storm 198,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.967,-92.272,2023,11,1.0,77169.0,,Mock,Z06
+2024-M199-USA,Natural,Meteorological,Storm,Mock storm 199,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.692,-96.863,2024,9,12.0,2849.0,,Mock,Z06
+2009-M200-USA,Natural,Meteorological,Storm,Mock storm 200,USA,United States of America,Americas,Midwest severe convective storms (illustrative),42.071,-92.315,2009,7,3.0,530.0,18037.0,Mock,Z06
+2017-M201-USA,Natural,Meteorological,Storm,Mock storm 201,USA,United States of America,Americas,Midwest severe convective storms (illustrative),38.773,-87.865,2017,10,21.0,1964.0,191212.0,Mock,Z06
+2011-M202-USA,Natural,Meteorological,Storm,Mock storm 202,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.315,-95.302,2011,11,9.0,675.0,258807.0,Mock,Z06
+2013-M203-USA,Natural,Meteorological,Storm,Mock storm 203,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.671,-89.51,2013,7,4.0,6939.0,6910.0,Mock,Z06
+2008-M204-USA,Natural,Meteorological,Storm,Mock storm 204,USA,United States of America,Americas,Midwest severe convective storms (illustrative),35.995,-95.301,2008,11,12.0,1658.0,414797.0,Mock,Z06
+2024-M205-USA,Natural,Meteorological,Storm,Mock storm 205,USA,United States of America,Americas,Midwest severe convective storms (illustrative),38.358,-90.104,2024,8,0.0,78610.0,134691.0,Mock,Z06
+2013-M206-USA,Natural,Meteorological,Storm,Mock storm 206,USA,United States of America,Americas,Midwest severe convective storms (illustrative),38.042,-93.042,2013,8,1.0,704.0,220137.0,Mock,Z06
+2000-M207-USA,Natural,Meteorological,Storm,Mock storm 207,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.075,-96.714,2000,10,0.0,,82233.0,Mock,Z06
+2003-M208-USA,Natural,Meteorological,Storm,Mock storm 208,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.491,-93.946,2003,6,0.0,34789.0,12526.0,Mock,Z06
+2006-M209-USA,Natural,Meteorological,Storm,Mock storm 209,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.944,-90.209,2006,7,5.0,4583.0,127807.0,Mock,Z06
+2024-M210-USA,Natural,Meteorological,Storm,Mock storm 210,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.758,-94.753,2024,9,4.0,1316.0,302395.0,Mock,Z06
+2021-M211-USA,Natural,Meteorological,Storm,Mock storm 211,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.779,-88.504,2021,6,1.0,44104.0,,Mock,Z06
+2011-M212-USA,Natural,Meteorological,Storm,Mock storm 212,USA,United States of America,Americas,Midwest severe convective storms (illustrative),38.518,-88.39,2011,10,2.0,3320.0,79464.0,Mock,Z06
+2023-M213-USA,Natural,Meteorological,Storm,Mock storm 213,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.111,-96.287,2023,10,10.0,993.0,2360.0,Mock,Z06
+2019-M214-USA,Natural,Meteorological,Storm,Mock storm 214,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.132,-92.982,2019,8,1.0,15213.0,,Mock,Z06
+2006-M215-USA,Natural,Meteorological,Storm,Mock storm 215,USA,United States of America,Americas,Midwest severe convective storms (illustrative),41.942,-97.446,2006,6,11.0,5077.0,87615.0,Mock,Z06
+2001-M216-USA,Natural,Meteorological,Storm,Mock storm 216,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.755,-88.432,2001,7,6.0,32760.0,15670.0,Mock,Z06
+2022-M217-USA,Natural,Meteorological,Storm,Mock storm 217,USA,United States of America,Americas,Midwest severe convective storms (illustrative),39.901,-92.888,2022,9,1.0,4074.0,336171.0,Mock,Z06
+2022-M218-USA,Natural,Meteorological,Storm,Mock storm 218,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.842,-98.344,2022,10,17.0,15096.0,266633.0,Mock,Z06
+2015-M219-USA,Natural,Hydrological,Flood,Mock flood 219,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.316,-91.952,2015,5,4.0,4382.0,7449.0,Mock,Z06
+2024-M220-USA,Natural,Hydrological,Flood,Mock flood 220,USA,United States of America,Americas,Midwest severe convective storms (illustrative),36.65,-94.992,2024,4,,8080.0,3279.0,Mock,Z06
+2011-M221-USA,Natural,Hydrological,Flood,Mock flood 221,USA,United States of America,Americas,Midwest severe convective storms (illustrative),40.417,-94.888,2011,1,,3089.0,9223.0,Mock,Z06
+2003-M222-USA,Natural,Hydrological,Flood,Mock flood 222,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.246,-99.51,2003,5,2.0,742.0,,Mock,Z06
+2011-M223-USA,Natural,Hydrological,Flood,Mock flood 223,USA,United States of America,Americas,Midwest severe convective storms (illustrative),39.98,-98.522,2011,6,45.0,18069.0,232077.0,Mock,Z06
+2001-M224-USA,Natural,Hydrological,Flood,Mock flood 224,USA,United States of America,Americas,Midwest severe convective storms (illustrative),39.515,-94.533,2001,4,0.0,7737.0,4899.0,Mock,Z06
+2003-M225-USA,Natural,Hydrological,Flood,Mock flood 225,USA,United States of America,Americas,Midwest severe convective storms (illustrative),37.835,-92.553,2003,2,2.0,4303.0,,Mock,Z06
+2015-M226-USA,Natural,Hydrological,Flood,Mock flood 226,USA,United States of America,Americas,Midwest severe convective storms (illustrative),39.115,-89.358,2015,5,11.0,16697.0,15379.0,Mock,Z06
+2019-M227-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 227,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.54,-73.802,2019,1,9.0,916.0,7310.0,Mock,Z07
+2020-M228-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 228,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.935,-70.324,2020,1,9.0,1647.0,220175.0,Mock,Z07
+2014-M229-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 229,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),47.987,-69.05,2014,2,9.0,,108839.0,Mock,Z07
+2007-M230-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 230,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.729,-71.203,2007,1,23.0,289.0,715.0,Mock,Z07
+2005-M231-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 231,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.731,-71.271,2005,1,2.0,6344.0,24201.0,Mock,Z07
+2010-M232-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 232,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.211,-71.972,2010,12,8.0,6267.0,13562.0,Mock,Z07
+2013-M233-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 233,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.592,-74.711,2013,1,1.0,3889.0,3329.0,Mock,Z07
+2021-M234-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 234,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.215,-71.649,2021,2,3.0,,18591.0,Mock,Z07
+2016-M235-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 235,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.434,-69.858,2016,2,4.0,3300.0,42351.0,Mock,Z07
+2024-M236-CAN,Natural,Meteorological,Extreme temperature,Mock extreme temperature 236,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.707,-74.607,2024,2,3.0,1013.0,,Mock,Z07
+2016-M237-CAN,Natural,Hydrological,Flood,Mock flood 237,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.505,-74.64,2016,4,15.0,4022.0,49785.0,Mock,Z07
+2021-M238-CAN,Natural,Hydrological,Flood,Mock flood 238,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.669,-69.188,2021,3,9.0,3585.0,30636.0,Mock,Z07
+2024-M239-CAN,Natural,Hydrological,Flood,Mock flood 239,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),47.088,-73.642,2024,1,7.0,13770.0,1487.0,Mock,Z07
+2004-M240-CAN,Natural,Hydrological,Flood,Mock flood 240,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),46.376,-74.135,2004,2,3.0,25233.0,13509.0,Mock,Z07
+2013-M241-CAN,Natural,Hydrological,Flood,Mock flood 241,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),48.683,-69.332,2013,1,6.0,1516.0,35478.0,Mock,Z07
+2011-M242-CAN,Natural,Hydrological,Flood,Mock flood 242,CAN,Canada,Americas,St. Lawrence winter ice (illustrative),45.536,-75.521,2011,6,6.0,3942.0,37838.0,Mock,Z07
