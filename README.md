@@ -236,7 +236,7 @@ Field definitions, status codes (`confirmed`, `historical`, `assumed`) and the m
 
 | Source | Used for | Notes |
 |---|---|---|
-| **EM-DAT**, the International Disaster Database (CRED, UCLouvain) | International disaster records | Free for non-commercial use with registration at [emdat.be](https://www.emdat.be). Check EM-DAT's terms before redistributing the raw file. |
+| **EM-DAT**, the International Disaster Database (CRED, UCLouvain) | International disaster records | Free for non-commercial use with registration at [emdat.be](https://www.emdat.be). |
 | **Atlas Digital de Desastres no Brasil** | Brazilian municipal disaster records | Original BRL values, converted to USD and inflation-adjusted in `full_dataset.py` |
 | **Banco Central do Brasil**, SGS series 3694 | Annual BRL per USD exchange rates | Downloaded automatically by `full_dataset.py` |
 | Company, port and government publications | Facilities and transport connections | Each record in `data/nodes.csv` and `data/edges.csv` has a `source_url` |
@@ -267,8 +267,8 @@ Field definitions, status codes (`confirmed`, `historical`, `assumed`) and the m
 
 ## Acknowledgments
 
-We thank **Dana McCarren, Brooke Brown and Rich Jacques of Noblis** for sponsoring this project and for their guidance throughout, and our faculty coach for advising the team.
+We thank **Noblis** for sponsoring this project and for their guidance throughout, and our faculty coach for advising the team.
 
 ## License and use
 
-Prepared for Noblis as part of the Virginia Tech Capstone program. Please contact the team before reusing or redistributing this code or data.
+Prepared for Noblis as part of the Virginia Tech Capstone program.
