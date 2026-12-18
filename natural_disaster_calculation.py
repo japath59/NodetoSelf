@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 DAMAGE_WEIGHT = 0.75
-DEATH_WEIGHT = 0.25
+DEATH_WEIGHT = 0.70
 
 
 DATA_FILE = (

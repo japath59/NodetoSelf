@@ -3,7 +3,6 @@ import re
 import unicodedata
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 from full_dataset import clean_text, state_key
@@ -208,38 +207,6 @@ def calculate_edge_vulnerability(edges, disasters):
         edges,
         "edge_id",
     )
-
-    return apply_distance_factor(summary, edges)
-
-
-def apply_distance_factor(summary, edges):
-    """Scale edge vulnerability by route length.
-
-    distance_factor = log10(1 + km) / log10(1 + longest km in the network),
-    so the longest route keeps its full score and short transfers are reduced.
-    """
-    distance = edges.set_index("edge_id")["distance_km"].astype(float)
-    longest = distance.max()
-
-    summary = summary.copy()
-    summary["distance_km"] = summary["edge_id"].map(distance)
-    summary["distance_factor"] = (
-        np.log10(1 + summary["distance_km"]) / np.log10(1 + longest)
-    )
-
-    frequency = summary["annual_frequency"]
-
-    # Hazard score before distance scaling (same formula as nodes).
-    summary["hazard_score"] = (
-        summary["average_severity"] * frequency / (1 + frequency)
-    ).round(2)
-
-    summary["vulnerability_score"] = (
-        summary["average_severity"]
-        * frequency
-        / (1 + frequency)
-        * summary["distance_factor"]
-    ).round(2)
 
     return summary
 
