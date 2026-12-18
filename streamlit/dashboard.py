@@ -695,21 +695,22 @@ def page_overview():
         st_folium(m, height=710, use_container_width=True, returned_objects=[])
 
     with col_graph:
+        legend = (
+            f"<span><i class='sw' style='background:{COLORS['active']}'></i>Route in use</span>"
+            f"<span><i class='sw' style='background:{COLORS['severed']}'></i>Offline or severed</span>"
+            f"<span><i class='sw' style='background:{COLORS['idle']}'></i>Available, not in use</span>"
+            f"<span><i class='ring'></i>Cut off from supply</span>"
+        )
+        if show_zones:
+            legend += "".join(f"<span><i class='box' style='background:{c}'></i>{t}</span>"
+                              for t, c in ZONE_COLORS.items())
+        st.markdown(f"<div class='legend' style='margin:4px 0 18px 0'>{legend}</div>",
+                    unsafe_allow_html=True)
         st.markdown("<div class='panel-title'>Network</div>", unsafe_allow_html=True)
         fig = link_chart(G, res)
         st.image(figure_svg(fig), width="stretch")
         plt.close(fig)
 
-    legend = (
-        f"<span><i class='sw' style='background:{COLORS['active']}'></i>Route in use</span>"
-        f"<span><i class='sw' style='background:{COLORS['severed']}'></i>Offline or severed</span>"
-        f"<span><i class='sw' style='background:{COLORS['idle']}'></i>Available, not in use</span>"
-        f"<span><i class='ring'></i>Cut off from supply</span>"
-    )
-    if show_zones:
-        legend += "".join(f"<span><i class='box' style='background:{c}'></i>{t}</span>"
-                          for t, c in ZONE_COLORS.items())
-    st.markdown(f"<div class='legend'>{legend}</div>", unsafe_allow_html=True)
 
 
     st.caption("Recovery report, hazard exposure, robustness and scoring tables are on the Analysis page.")
